@@ -1,7 +1,7 @@
 # A Lodjinha
 
 Versão mínima: iOS 9</br>    
-Linguagem: Swift</br>
+Linguagem: Swift 5.0</br>
 
 Serão consideradas funcionalidades completas se:
 
